@@ -1,0 +1,6 @@
+{
+  "name": "The Shifting Cabin",
+  "description": "A realistic first-person 3D infinite world exploration and psychological mystery survival game with procedural biomes, dynamic weather, seasons, wildlife, and a mysterious cabin that relocates whenever you sleep.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
